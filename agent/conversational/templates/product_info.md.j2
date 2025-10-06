@@ -1,0 +1,25 @@
+
+# {{ product.name }}
+
+{% if product.annual_fee %}
+**Annual Fee:** ${{ product.annual_fee }}
+{% endif %}
+
+{% if product.rewards %}
+## Rewards
+{% for reward in product.rewards %}
+- {{ reward }}
+{% endfor %}
+{% endif %}
+
+{% if product.features %}
+## Key Features
+{% for feature in product.features %}
+- {{ feature }}
+{% endfor %}
+{% endif %}
+
+{% if product.opening_bonus %}
+## Welcome Bonus
+{{ product.opening_bonus }}
+{% endif %}

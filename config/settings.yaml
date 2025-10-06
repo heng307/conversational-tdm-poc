@@ -1,0 +1,5 @@
+llama_model: llama2
+base_url: "http://localhost:11434"
+temperature: 0.7
+vector_store_path: "src/data/vector_store"
+document_directory: "src/data/documents"

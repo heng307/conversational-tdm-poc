@@ -1,0 +1,16 @@
+
+# Product Comparison
+
+| Feature | {% for p in products %}{{ p.name }} | {% endfor %}
+|---------|{% for p in products %}-------------|{% endfor %}
+| Annual Fee | {% for p in products %}${{ p.annual_fee }} | {% endfor %}
+{% if products[0].rewards %}| Rewards | {% for p in products %}{% if p.rewards %}{{ p.rewards[0] }}{% endif %} | {% endfor %}{% endif %}
+{% if products[0].features %}| Key Feature | {% for p in products %}{% if p.features %}{{ p.features[0] }}{% endif %} | {% endfor %}{% endif %}
+
+## Key Differences
+{% for p in products %}
+### {{ p.name }}
+- Annual fee: ${{ p.annual_fee }}
+{% if p.rewards %}- Top reward: {{ p.rewards[0] }}{% endif %}
+{% if p.features %}- Notable feature: {{ p.features[0] }}{% endif %}
+{% endfor %}

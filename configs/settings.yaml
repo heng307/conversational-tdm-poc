@@ -1,0 +1,15 @@
+env: dev
+data_dir: data
+index_path: data/vector_store
+model_name: llama2
+chat_model_name: llama2
+embedding_model_name: bge-small-en-v1.5
+vector_store_type: faiss
+
+# API configurations
+api_host: localhost
+api_port: 8000
+
+# Logging
+log_level: INFO
+debug: false
